@@ -50,5 +50,5 @@ def main():
 	sup = create_supabase(sup_url, sup_key, sup_email, sup_password)
 	sup_insert(sup, db_name, vac)
 
-if __name__ = "__main__":
+if __name__ == "__main__":
 	main()
