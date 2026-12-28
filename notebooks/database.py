@@ -21,7 +21,8 @@ def create_supabase(sup_url, sup_key, sup_email, sup_password):
   return supabase
 
 def sup_insert(db, db_name, vacancy):
-  db.table(db_name).insert(vacancy).execute()
+  response = db.table(db_name).insert(vacancy).execute()
+  return response
   
 def main():
 	# ---------------------------------
